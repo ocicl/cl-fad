@@ -2,9 +2,14 @@
 
 Portable pathname library for Common Lisp.
 
+This package is the upstream source below plus a temporary patch,
+=egcl.patch=, that adds Evergreen Common Lisp (EGCL) support.
+=prep.sh= applies it before packaging.  Remove both once
+https://github.com/edicl/cl-fad/pull/43 is merged.
+
 |---------+----------------------------------------------------------------------|
 | source  | file:https://github.com/edicl/cl-fad/archive/refs/tags/v0.7.6.tar.gz |
-| version | 0.7.6                                                                |
+| version | 0.0.0                                                                |
 | systems | cl-fad                                                               |
 |---------+----------------------------------------------------------------------|
   
