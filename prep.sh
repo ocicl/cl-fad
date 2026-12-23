@@ -1,5 +1,5 @@
 #!/bin/sh
-# Temporary: adds Evergreen Common Lisp (EGCL) support to trivial-garbage
+# Temporary: adds Evergreen Common Lisp (EGCL) support to cl-fad
 # until the upstream pull request below is merged.  Upstream source is
 # unchanged: https://github.com/edicl/cl-fad
 #   PR: https://github.com/edicl/cl-fad/pull/43
